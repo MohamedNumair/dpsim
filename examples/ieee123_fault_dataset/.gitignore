@@ -1,0 +1,6 @@
+# generated artifacts (regenerate with the scripts)
+data/123Bus/
+data/IEEELineCodes.DSS
+logs/
+dataset/
+*.npz
